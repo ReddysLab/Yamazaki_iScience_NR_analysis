@@ -1,0 +1,11 @@
+file,id,receptor,ligand,subfamily,ligand_class,com_x,com_y,com_z,dist_res1,cont_res1
+/Users/shintaroyamazaki/Desktop/Protein/Nuclear_receptor/PBDs/docked_AR_androstenediol.pdb,docked_AR_androstenediol,AR,androstenediol,NR3,androgen,-7.774,-8.804,-1.37,0,1
+/Users/shintaroyamazaki/Desktop/Protein/Nuclear_receptor/PBDs/docked_AR_dht.pdb,docked_AR_dht,AR,dht,NR3,androgen,-8.669823529411765,16.836019607843138,1.8398627450980392,0.24240973963762222,1
+/Users/shintaroyamazaki/Desktop/Protein/Nuclear_receptor/PBDs/docked_AR_estradiol.pdb,docked_AR_estradiol,AR,estradiol,NR3,estrogen,-8.119613636363637,16.333136363636363,1.4780454545454544,0.4222298616563981,1
+/Users/shintaroyamazaki/Desktop/Protein/Nuclear_receptor/PBDs/docked_AR_testosterone.pdb,docked_AR_testosterone,AR,testosterone,NR3,androgen,-8.466551020408163,16.745183673469388,1.792061224489796,0.35071164543574784,1
+/Users/shintaroyamazaki/Desktop/Protein/Nuclear_receptor/PBDs/docked_AR_vitaminD2.pdb,docked_AR_vitaminD2,AR,vitaminD2,NR3,vitamin,-4.859232876712329,-13.510534246575343,13.453602739726028,0.5376783321146967,1
+/Users/shintaroyamazaki/Desktop/Protein/Nuclear_receptor/PBDs/docked_ESR1_androstenediol.pdb,docked_ESR1_androstenediol,ESR1,androstenediol,NR3,androgen,-15.274,2.561,-17.334,0,1
+/Users/shintaroyamazaki/Desktop/Protein/Nuclear_receptor/PBDs/docked_ESR1_dht.pdb,docked_ESR1_dht,ESR1,dht,NR3,androgen,0.858764705882353,3.871470588235294,-11.778392156862745,0.23055626350407857,1
+/Users/shintaroyamazaki/Desktop/Protein/Nuclear_receptor/PBDs/docked_ESR1_estradiol.pdb,docked_ESR1_estradiol,ESR1,estradiol,NR3,estrogen,0.9319772727272727,3.078068181818182,-12.0165,0.45411832251860035,1
+/Users/shintaroyamazaki/Desktop/Protein/Nuclear_receptor/PBDs/docked_ESR1_testosterone.pdb,docked_ESR1_testosterone,ESR1,testosterone,NR3,androgen,0.5284285714285715,3.674591836734694,-11.997428571428571,0.34644898660453805,1
+/Users/shintaroyamazaki/Desktop/Protein/Nuclear_receptor/PBDs/docked_ESR1_vitaminD2.pdb,docked_ESR1_vitaminD2,ESR1,vitaminD2,NR3,vitamin,-10.17882191780822,13.685589041095891,-6.679027397260274,0.49645922081195043,1
